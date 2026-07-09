@@ -33,9 +33,6 @@ placement_project/
 │           ├── placements_2023-24.csv
 │           ├── placements_2024-25.csv
 │           └── placements_2025-26.csv
-├── scripts/
-│   ├── parse_pdfs.py                  # Step 1: PDFs -> clean master CSV
-│   └── split_yearly_csv.py            # Step 2: master CSV -> per-year CSVs
 ├── notebooks/
 │   ├── 01_yearly_trend.py             # Chart: total students placed per year
 │   ├── 02_branch_trend.py             # Chart: branch-wise placements over years
@@ -82,20 +79,13 @@ placement_project/
 ```bash
 pip install -r requirements.txt
 ```
-`scripts/parse_pdfs.py` also requires **poppler-utils** (for `pdftotext`) to be
+
 installed on your system:
 ```bash
 # macOS
 brew install poppler
 # Ubuntu/Debian
 sudo apt-get install poppler-utils
-```
-
-### 2. Rebuild the dataset from the raw PDFs
-```bash
-python3 scripts/parse_pdfs.py        # -> data/processed/placements_master.csv
-python3 scripts/split_yearly_csv.py  # -> data/processed/yearly/*.csv
-```
 
 ### 3. Generate the EDA charts
 ```bash
