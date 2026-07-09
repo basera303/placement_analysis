@@ -84,21 +84,16 @@ placement_project/
 pip install -r requirements.txt
 ```
 
-installed on your system:
-```bash
-# macOS
-brew install poppler
-# Ubuntu/Debian
-sudo apt-get install poppler-utils
+
 
 ### 3. Generate the EDA charts
 ```bash
 cd notebooks
-python3 01_yearly_trend.py
-python3 02_branch_trend.py
-python3 03_ctc_trend.py
-python3 04_top_recruiters.py
-python3 05_top_ctc.py
+py 01_yearly_trend.py
+py 02_branch_trend.py
+py 03_ctc_trend.py
+py 04_top_recruiters.py
+py 05_top_ctc.py
 ```
 Charts are saved to `charts/`.
 
@@ -122,5 +117,4 @@ streamlit run dashboard/app.py
 
 ## Tech Stack
 
-Python (pandas), Matplotlib, Streamlit + Plotly (dashboard), poppler-utils
-(PDF text extraction).
+Python (pandas), Matplotlib, Streamlit + Plotly (dashboard)
