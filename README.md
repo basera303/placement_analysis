@@ -4,6 +4,10 @@ An end-to-end data analytics project that extracts, cleans, analyzes, and visual
 8 years of real campus placement records (official PDFs) from a college, covering
 company-wise recruitment, branch-wise hiring, and CTC (salary) trends.
 
+
+## 🚀 Live Demo
+https://placement-analysis-dashboard.streamlit.app/
+
 ## Project Structure
 
 ```
